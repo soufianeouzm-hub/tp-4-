@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TP N° 4 Les conteneurs</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">
+            <img src="tinghir.jpg" alt="image1">
+            <h1>Les gorges de Todgha</h1>
+            <p>Les Gorges du Todgha , situées dans le sud-est du Maroc, sont l’une des merveilles naturelles les plus spectaculaires du pays. Cette destination fascinante, avec ses paysages impressionnants et sa culture berbère authentique, est un lieu de prédilection pour les aventuriers, les amoureux de la nature et ceux en quête d’authenticité culturelle.</p>
+        <button>Voir plus</button>
+     </div>
+        <div class="box box2">
+            <img src="dades2.jpg" alt="image2">
+            <h1>Les gorges de Dades</h1>
+            <p>Les gorges sont originellement formées par des roches sédimentaires déposées en milieu marin sur une longue période, du Jurassique à l'Éocène. Puis ces roches ont été exondées au cours de l'orogenèse alpine, à l'Oligocène. Le Dadès s'est formé au cours du soulèvement ; il s'est donc enfoncé par antécédence dans les roches qui étaient poussées vers le haut, creusant des gorges dans les marnes, grès ou calcaires[</p>
+            <button>Voir plus</button>
+        </div>
+        <div class="box box3">
+            <img src="merzouga.jpg" alt="image3">
+            <h1> le desert de merzouga</h1>
+            <p>Le petit village de Merzouga, qui est la porte d’entrée du désert du même nom, se trouve dans la partie est du pays, à quelques dizaines de kilomètres de la frontière algérienne</p>
+            <button>Voir plus</button>
+        </div>
+        <div class="box box4">
+            <img src="zazte.jpg" alt="image4">
+            <h1> Kasbah d'Aït Ben Haddou </h1>
+            <p>La Kasbah d'Aït Ben Haddou est un site classé au patrimoine mondial de l'UNESCO, situé dans la province d'Ouarzazate, au Maroc. Ce ksar, un village fortifié en terre crue, a été fondé au XVIIe siècle par Aït Ben Haddou et est connu pour son architecture unique et son histoire riche</p>
+            <button>voir plus</button>
+        </div>
+        <div class="box box5">
+        <img src="mgouna.jpg" alt="image 5">
+        <h1>  les gorges de achaabou mgoun</h1>
+        <P> aut Atlas Central est considéré par les randonneurs comme le plus beau massif à tout niveau ,par ses hauts plateaux , ses magnifiques canyons (gorges) , ses pâturages ,son beau sommet le Mgoun culminant à 4068 m ,ses pittoresques vallées berbères plus particulièrement Vallée Bouguemmaz , Vallée Ouzighimt , Vallée Tassaoute et la bellissima Vallée des roses ,Sans oublier la route des 1000 Kasbahs </P>
+        <button>voir plus</button>
+        </div>
+    </div>
+</body>
+</html>
+==========================================================================================
+CSS:
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 20px;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.box {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+.box:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+.box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.box h1 {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #333;
+}
+.box p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+button {
+    background-color: #21e64f;
+    color: rgb(23, 23, 23);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+button:hover {
+    background-color: #1c6aaa;
+}
